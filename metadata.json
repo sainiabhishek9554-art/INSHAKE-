@@ -1,0 +1,6 @@
+{
+  "name": "INSHAKE",
+  "description": "Autonomous Personal AI Assistant with AI Coder Studio (Deep Thinking, Virtual Workspace, Code Editor, Test Suite & ZIP Export), Story-to-Video Studio, Character Generation, Veo 3 Video & Lyria Audio Engines, Memory & Voice Commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Filter for all USB devices or standard PC debug interfaces -->
+    <usb-device class="255" subclass="66" protocol="1" />
+    <usb-device />
+</resources>

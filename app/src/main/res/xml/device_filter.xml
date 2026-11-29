@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ADB / Fastboot Debug Interface -->
+    <usb-device class="255" subclass="66" protocol="1" />
+    
+    <!-- CDC Communication & Serial Data Interfaces -->
+    <usb-device class="2" />
+    <usb-device class="10" />
+    <usb-device class="255" />
+    
+    <!-- Targeted Hardware Identifiers (Vendor IDs) -->
+    <!-- FTDI Chip (0x0403) -->
+    <usb-device vendor-id="1027" />
+    <!-- Silicon Labs CP210x (0x10C4) -->
+    <usb-device vendor-id="4292" />
+    <!-- Prolific PL2303 (0x067B) -->
+    <usb-device vendor-id="1659" />
+    <!-- Qinheng CH340/CH341 (0x1A86) -->
+    <usb-device vendor-id="6790" />
+    <!-- Arduino SA (0x2341) -->
+    <usb-device vendor-id="9025" />
+    <!-- Google Inc / Android (0x18D1) -->
+    <usb-device vendor-id="6353" />
+    
+    <!-- Catch-all filter for any attached USB device -->
+    <usb-device />
+</resources>

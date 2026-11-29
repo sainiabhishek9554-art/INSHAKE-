@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">INSHAKE</string>
+    <string name="accessibility_service_description">INSHAKE Assistive Copilot reads on-screen context when requested by voice and assists with contextual AI actions on an explicit user allow-list.</string>
+</resources>

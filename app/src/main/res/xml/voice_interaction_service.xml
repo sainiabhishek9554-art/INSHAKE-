@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sessionService="com.example.system.InshakeVoiceInteractionSessionService"
+    android:recognitionService="com.example.system.InshakeRecognitionService"
+    android:settingsActivity="com.example.MainActivity"
+    android:supportsAssist="true"
+    android:supportsLocalInteraction="true" />
+
+
